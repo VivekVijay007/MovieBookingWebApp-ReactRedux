@@ -1,0 +1,85 @@
+
+{
+  "movies": [
+    {
+      "id": "1",
+      "name": "Avengers: Doomsday",
+      "rating": null,
+      "votes": "1.5M+ Likes",
+      "certificate": "UA13+",
+      "languages": ["English", "Hindi", "Tamil", "Telugu"],
+      "genre": "Action",
+      "image": "https://lumiere-a.akamaihd.net/v1/images/g_movies_avengersdoomsday_d23update_poster_8c2ab836.jpeg?region=0%2C0%2C1300%2C730"
+    },
+    {
+      "id": "2",
+      "name": "Cosmic Samson",
+      "rating": 8.2,
+      "votes": "7.2K+ Votes",
+      "certificate": "UA16+",
+      "languages": ["Malayalam"],
+      "genre": "",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJsEmDjYBF7L4qfTWUSwQTBPFt-dZAetv8WYgJ1HpzCA&s=10"
+    },
+    {
+      "id": "3",
+      "name": "Mayan-Beyond The Shadows",
+      "rating": 8.8,
+      "votes": "41.8K+ Votes",
+      "certificate": "UA16+",
+      "languages": ["Malayalam"],
+      "genre": "",
+      "image": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/mayan--beyond-the-shadows-et00526481-1796107377.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Many Many Happy Returns",
+      "rating": 9.0,
+      "votes": "1.5K+ Votes",
+      "certificate": "UA16+",
+      "languages": ["Malayalam"],
+      "genre": "",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ2X5Ge5ku9HoHAtGSlKzHTMCZhNHTYeIfZBnYN1sbneY1e1PCQZhsu24FV3baC9Eu3nlBKjvjQBdk9Cm_Wo2QqgTM5KDPzutACZwJgw&s"
+    },
+    {
+      "id": "5",
+      "name": "Pathira Kurukkan",
+      "rating": 8.8,
+      "votes": "500+ Votes",
+      "certificate": "UA13+",
+      "languages": ["Malayalam"],
+      "genre": "",
+      "image": "https://cf-images.assettype.com/newindianexpress/2026-08-21/oxlfblr4/Pathira_Kurukkan_first_look.jpg?auto=format%2Ccompress&fit=max&w=1024"
+    },
+    {
+      "id": "6",
+      "name": "Hail Mary",
+      "rating": 9.0,
+      "votes": "22.5K+ Votes",
+      "certificate": "UA16+",
+      "languages": ["Malayalam"],
+      "genre": "",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hail_Mary_Movie_Malayalam_Poster.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Pinnale",
+      "rating": 9.0,
+      "votes": "240+ Votes",
+      "certificate": "UA16+",
+      "languages": ["Malayalam"],
+      "genre": "",
+      "image": "https://thirasheela.com/uploads/thirasheela/movies/2026/12/01012242-e98c3108.webp"
+    },
+    {
+      "id": "8",
+      "name": "Dune: Part Three",
+      "rating": null,
+      "votes": "172K+ Likes",
+      "certificate": "UA16+",
+      "languages": ["Malayalam"],
+      "genre": "Sci-Fi",
+      "image": "https://www.dunemovie.com/insider/images/trailers/dune_3.jpg"
+    }
+  ]
+}
