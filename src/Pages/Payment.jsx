@@ -150,7 +150,7 @@ function Payment() {
             <div className="text-center">
 
               <img
-                src="https://placehold.co/220x220?text=UPI+QR+Code"
+                src="./src/assets/Screenshot 2026-12-18 165107.png"
                 alt="UPI QR Code Placeholder"
                 className="img-fluid border rounded p-2"
                 style={{
