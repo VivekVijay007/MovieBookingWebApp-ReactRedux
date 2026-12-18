@@ -12,9 +12,7 @@ const bookingSlice = createSlice({
 
     addBooking: (state, action) => {
 
-      const exists = state.myBookings.find(
-        booking => booking.bookingId === action.payload.bookingId
-      )
+      const exists = state.myBookings.find(booking => booking.bookingId === action.payload.bookingId)
 
       if (!exists) {
         state.myBookings.push(action.payload)
@@ -23,9 +21,7 @@ const bookingSlice = createSlice({
     },
 
     removeBooking: (state, action) => {
-      state.myBookings = state.myBookings.filter(
-        booking => booking.bookingId !== action.payload
-      )
+      state.myBookings = state.myBookings.filter(booking => booking.bookingId !== action.payload)
     },
 
     clearBookings: (state) => {
@@ -35,10 +31,6 @@ const bookingSlice = createSlice({
   }
 })
 
-export const {
-  addBooking,
-  removeBooking,
-  clearBookings
-} = bookingSlice.actions
+export const {addBooking,removeBooking,clearBookings} = bookingSlice.actions
 
 export default bookingSlice.reducer
